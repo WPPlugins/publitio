@@ -15,8 +15,8 @@
  * @wordpress-plugin
  * Plugin Name:       Publitio
  * Plugin URI:        https://publit.io/
- * Description:       Simple Image & Video Asset Management in the cloud. 
- * Version:           1.0.0
+ * Description:       Publitio plugin integrates Publitio cloud media into WordPress with a simple block for effortless uploading, browsing, and embedding of image, video, audio, document or archive files right within the editor.
+ * Version:           2.2.6
  * Author:            Publitio
  * Author URI:        https://publit.io
  * License:           GPL-2.0+
@@ -35,7 +35,8 @@ if ( ! defined( 'WPINC' ) ) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'PUBLITIO_PLUGIN_NAME_VERSION', '1.0.0' );
+define( 'PUBLITIO_PLUGIN_NAME_VERSION', '2.2.6' );
+define( 'PUBLITIO_PLUGIN_NAME', plugin_basename(__FILE__) );
 
 /**
  * The code that runs during plugin activation.
@@ -63,6 +64,14 @@ register_deactivation_hook( __FILE__, 'deactivate_publitio' );
  * admin-specific hooks, and public-facing site hooks.
  */
 require plugin_dir_path( __FILE__ ) . 'includes/class-publitio.php';
+
+/**
+ * Block Initializer.
+ *
+ * @since    2.0.1
+ */
+require_once plugin_dir_path( __FILE__ ) . 'block/src/init.php';
+
 
 /**
  * Begins execution of the plugin.
