@@ -4,7 +4,7 @@ Donate link: https://publit.io
 Tags: publitio, images, videos, embed, upload
 Requires at least: 3.0.1
 Tested up to: 6.9
-Stable tag: 2.2.6
+Stable tag: 2.2.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -188,6 +188,9 @@ Support is available by contacting support@publit.io, using on site support webw
 * Optimization
 * WP 6.9 check OK
 
+= 2.2.7 =
+* Fixed "Select file from Publitio" in the block editor on recent WordPress (iframed editor canvas): modal opens properly again and closes on insert
+
 == Upgrade Notice ==
 
 = 1.0 =
@@ -277,3 +280,5 @@ Publitio Plugin (Version 2.0.0) is compatible with WP 5.0+ however you will need
 * Security fixes
 * Optimization
 * WP 6.9 check OK
+= 2.2.7 =
+* Fixes the block editor "Select file" modal on recent WordPress versions - update recommended
